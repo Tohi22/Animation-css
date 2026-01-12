@@ -1,0 +1,59 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Franklin Gothic Medium', sans-serif;
+}
+
+body{
+    width:100vw;
+    height:100vh;
+    background:#c0baba;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.animation{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+.bars{
+    display:flex;
+    gap:8px;
+    height:60px;
+}
+
+.bars .cbars{
+    width:7px;
+    height:100%;
+    background:#0e0101;
+    border-radius:4px;
+    animation:wave 1.2s infinite ;
+}
+
+.bars .one{animation-delay:0s;}
+.bars .two{animation-delay:.1s;}
+.bars .three{animation-delay:.2s;}
+.bars .four{animation-delay:.3s;}
+.bars .five{animation-delay:.4s;}
+
+.text{
+    font-size:28px;
+    font-weight: 400;
+    letter-spacing:2px;
+    color:#111;
+}
+
+@keyframes wave{
+    0%,100%{transform:scaleY(.3);}
+    50%{transform:scaleY(1.2);}
+}
+
+@keyframes line{
+    0%{width:0;}
+    50%{width:100%;}
+    100%{width:0;}
+}
